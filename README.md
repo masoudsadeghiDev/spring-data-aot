@@ -160,17 +160,17 @@ Open `client.http` in IntelliJ to run pre-configured requests with comments expl
 
 **Search for coffees (complex LIKE query):**
 ```bash
-curl "http://localhost:8080/api/coffees/search?pattern=latte"
+curl "http://localhost:8080/api/coffee/search?pattern=latte"
 ```
 
 **Filter by size and price (multi-property query):**
 ```bash
-curl "http://localhost:8080/api/coffees/filter?size=MEDIUM&minPrice=5.00"
+curl "http://localhost:8080/api/coffee/filter?size=MEDIUM&minPrice=5.00"
 ```
 
 **Find affordable coffees (custom SQL query):**
 ```bash
-curl "http://localhost:8080/api/coffees/affordable?size=LARGE&maxPrice=6.00"
+curl "http://localhost:8080/api/coffee/affordable?size=LARGE&maxPrice=6.00"
 ```
 
 **Find orders by customer (simple derived query):**
